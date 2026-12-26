@@ -1,0 +1,55 @@
+# encontro
+[[1d4+1]] {bando:caçadores de quatro patas} seguem o grupo pela crista, sempre à mesma distância. | Esperam alguém escorregar. Um ataque decidido contra o líder os faz recuar.
+Uma {fera:fera solitária} bloqueia a única ponte de pedra e boceja. | Dorme ali por causa do sol. Quando a sombra chega, em duas horas, ela sai sozinha.
+[[1d4+2]] {saqueadores:saqueadores} oferecem corda e ajuda no pior trecho da subida. | A corda é boa. O plano é cobrar o preço no meio do caminho.
+Uma fila de {povo:montanheses} carrega um sino de bronze encosta acima, cantando. | Faltam dois braços. Quem ajudar pode dar a primeira badalada, que espanta a má sorte.
+Um {morto:alpinista congelado} estende a mão quando alguém passa. | Quer que levem sua carta. Aceita qualquer promessa sincera e volta a ficar imóvel.
+Uma {magica:criatura mágica} feita de neve copia cada gesto de quem está na frente. | Não entende palavras. Ensinar um gesto gentil faz com que ela abra um atalho.
+Uma {praga:praga} branca brota das fendas do gelo assim que o sol bate. | São pequenas e lentas no frio. Voltar para a sombra já as detém.
+Um rugido solta neve dos picos. Lá em cima, uma forma muda de lugar. | Uma {ameaca:ameaça maior} marca território. Descer uma encosta basta para ela perder o interesse.
+Um {povo:guia} sem um dos dedos aposta que chega ao passo antes do grupo. | Conhece o atalho e ganha sempre. Perde de propósito para quem lhe pagar uma bebida.
+Uma {fera:fera} de pelo branco defende a entrada de uma gruta e não ataca. | Dentro há filhotes e um viajante ferido que eles adotaram.
+[[1d4+1]] {saqueadores:caçadores ilegais} discutem como descer com ovos enormes. | A mãe dos ovos volta logo. Quem devolver os ovos ao ninho evita um problema para todos.
+Dois monges sentados na neve jogam dados e discutem filosofia. | Guardam um abrigo aquecido. Deixam entrar quem responder com honestidade ao que mais teme.
+
+# perigo
+Um estalo seco corre pela neve acima do grupo. | Avalanche. Atravessar para o lado é difícil; abrigar-se atrás de uma rocha grande é médio.
+O ar rareia e cada passo pesa como três. | Mal da altitude. Subir devagar ou acampar mais baixo resolve. Forçar a marcha exaure o grupo.
+O gelo do caminho é fino e azul, com água correndo embaixo. | O gelo cede com pouco peso. Distribuir o peso é fácil. Uma corda entre todos salva quem cair.
+O sol na neve machuca os olhos depois de uma hora. | Cegueira temporária ao fim do dia. Um pano com fendas estreitas evita.
+A cornija de neve parece chão firme, mas não há nada embaixo dela. | Testar com um bastão é fácil. Quem pisar sem testar cai com a neve.
+Um raio atinge o pico e todas as peças de metal começam a zumbir. | A próxima descarga vem em instantes. Largar o metal e descer alguns metros protege.
+Pedras mornas e cheiro de ovo podre numa curva abrigada do vento. | Vapores que sufocam quem dorme. Bom lugar para se aquecer em pé, péssimo para acampar.
+A trilha esculpida no paredão tem a largura de um pé. | Dificuldade média com corda e alta sem. Montarias precisam de outro caminho, meio dia mais longo.
+Um vento gelado muda de direção e apaga o rastro atrás do grupo. | Nevasca em uma hora. Cavar um abrigo na neve é a melhor saída para quem está exposto.
+Agulhas de gelo pendem do teto da passagem e tilintam. | Som alto derruba todas. Passar em silêncio, um por vez, é fácil.
+A corda fixa deixada por outros viajantes está gasta em um ponto só. | Alguém a cortou pela metade. Emendar leva dez minutos. Não olhar sai caro.
+As mãos param de obedecer e ninguém sente os dedos dos pés. | Princípio de congelamento. Parar, secar e aquecer agora evita dano duradouro.
+
+# achado
+Uma cabana de pedra com telhado de turfa e um caderno de visitas. | Abrigo de montanha. A última assinatura é de ontem e pede ajuda no passo.
+Uma fonte de água quente entre rochas cobertas de neve. | Um banho recupera o cansaço de um dia inteiro. Animais pacíficos também usam.
+Bandeirinhas desbotadas ligam dois picos por cima do vazio. | Cada uma traz um pedido escrito. O fio aguenta mensagens, não pessoas.
+A entrada de uma mina com trilhos e um vagonete em bom estado. | O vagonete desce até o vale em minutos. Freia mal, mas freia.
+Um ninho abandonado, grande como uma sala, forrado de coisas brilhantes. | Quase tudo é vidro. Quase. A dona do ninho não volta mais.
+Uma estátua sem cabeça segura uma tigela sempre cheia de água limpa. | A água não congela. Um cantil enchido ali também não congela por três dias.
+Uma janela talhada na rocha, com vista para o outro lado da montanha. | Dá para planejar a rota do dia seguinte sem errar o caminho.
+Um jardim de flores azuis cresce direto no gelo. | Uma flor seca vale muito para boticários. Colhidas em excesso, não voltam a nascer.
+Uma escada em espiral desce para dentro do pico e o ar é morno. | Antigo observatório. Os mapas das estrelas nas paredes também servem para navegar.
+Um trenó encostado, com uma mochila arrumada e um bilhete: "pode usar". | Funciona bem. Quem escreveu mora no vale e gosta de receber o trenó de volta.
+Um eco que devolve as palavras com um atraso de minutos. | Ouve-se também o que outros disseram ali mais cedo. Hoje há uma conversa suspeita.
+Uma forja a céu aberto, alimentada por uma fenda quente. | Quem sabe trabalhar metal conserta tudo ali na metade do tempo.
+
+# rastro
+Pegadas gigantes que terminam no meio da neve lisa. | Uma {ameaca:ameaça maior} levantou voo deste ponto. A última pegada aponta para o ninho.
+Uma luva congelada com a mão aberta, apontando para baixo. | O dono desceu por ali com pressa. A outra luva está dez passos adiante.
+Sulcos paralelos na neve, retos e fundos. | Trenós pesados de [[1d4+2]] {saqueadores:contrabandistas}. Passam sempre de madrugada.
+Tufos de pelo branco presos no gelo, na altura do peito. | Uma {fera:fera} esfrega o corpo nesta parede. Está trocando de pelagem e anda irritada.
+Uma corrente de pegadas leves que não afundam na neve fofa. | Uma {magica:criatura mágica} passou. Pisar nas mesmas marcas também não afunda, por alguns minutos.
+Restos de fogueira feita com cabos de ferramentas. | Mineradores {povo:da montanha} ficaram presos aqui e queimaram tudo. Saíram há dois dias, vivos.
+Uma cabra-montês inteira, congelada em pé e sem ferimentos. | Um {morto:morto-vivo} de frio passou por perto. Acampar aqui é má ideia.
+Grampos de escalada novos em folha, numa rota que não está no mapa. | Alguém abriu caminho até uma caverna. Não quer visita.
+Aves carniceiras circulam sobre um ponto fixo e não descem. | Um {bando:bando} ainda está comendo. As aves esperam a vez.
+Pó negro sobre a neve, em camada fina e recente. | Um respiradouro soltou cinza. O vale do leste vai amanhecer coberto.
+Marcas de dentes miúdos em couro, corda e madeira. | Uma {praga:praga} rói tudo que tem gordura. Pendurar a carga à noite evita prejuízo.
+Um assobio de três notas, repetido de pico em pico. | Código dos {povo:montanheses}. Três notas querem dizer "estranhos, mas calmos".

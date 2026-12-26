@@ -1,0 +1,41 @@
+{
+  "id": "fronteiras-hex",
+  "title": "Fronteiras por Hex",
+  "description": "Pinte regiões em qualquer cena com grade hexagonal: fronteiras coloridas, destaque ao passar o mouse, card com imagem, tabelas de hexcrawl por terreno e elenco de criaturas do seu sistema.",
+  "version": "1.3.0",
+  "authors": [
+    {
+      "name": "Calangos e Catacumbas",
+      "url": "https://github.com/mestrehugorpg"
+    }
+  ],
+  "compatibility": {
+    "minimum": "13",
+    "verified": "14"
+  },
+  "esmodules": [
+    "scripts/main.mjs"
+  ],
+  "styles": [
+    "styles/fronteiras.css"
+  ],
+  "packs": [
+    {
+      "name": "biblioteca",
+      "label": "Hexcrawl: tabelas por terreno",
+      "path": "packs/biblioteca",
+      "type": "RollTable",
+      "ownership": {
+        "PLAYER": "NONE",
+        "ASSISTANT": "OWNER"
+      }
+    }
+  ],
+  "url": "https://github.com/mestrehugorpg/fronteiras-hex",
+  "manifest": "https://github.com/mestrehugorpg/fronteiras-hex/releases/latest/download/module.json",
+  "download": "https://github.com/mestrehugorpg/fronteiras-hex/releases/download/v1.3.0/fronteiras-hex.zip",
+  "readme": "https://github.com/mestrehugorpg/fronteiras-hex#readme",
+  "changelog": "https://github.com/mestrehugorpg/fronteiras-hex/blob/main/CHANGELOG.md",
+  "bugs": "https://github.com/mestrehugorpg/fronteiras-hex/issues",
+  "license": "LICENSE"
+}

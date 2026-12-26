@@ -1,0 +1,55 @@
+# encontro
+[[1d4+1]] {bando:predadores em bando} descem a encosta em leque, sem pressa. | Empurram a presa para um vale sem saída. Subir, e não fugir, estraga o plano deles.
+Uma {fera:fera solitária} rola pedras morro abaixo, como quem brinca. | É territorial e curiosa. Comida jogada longe a distrai por tempo suficiente.
+[[1d4+2]] {saqueadores:saqueadores} montaram uma cancela entre dois morros e cobram passagem. | O preço é alto, mas negociável. O chefe tem medo de altura e nunca sobe para vigiar.
+Um {povo:pastor de cabras} toca flauta e as cabras respondem em coro. | Conhece cada gruta da região. Troca informações por sal ou novidades.
+Um {morto:morto-vivo} empurra uma pedra morro acima e a deixa rolar de volta. | Cumpre uma pena. Ajudá-lo a chegar ao topo o liberta, e ele indica onde escondeu o que roubou.
+Uma colina abre um olho. Era o dorso de uma {magica:criatura mágica} adormecida. | Pede desculpas por ter assustado. Responde a uma pergunta sobre o passado do lugar.
+De uma toca aberta por um deslizamento sai uma {praga:praga} que não para mais. | Tapar a boca da toca é difícil, mas encerra tudo. Fugir pelo topo é fácil.
+Sinos tocam em três morros ao mesmo tempo. É um aviso. | Uma {ameaca:ameaça maior} saiu do covil. Os {povo:moradores} se escondem em grutas e aceitam estranhos.
+Duas {povo:mineradoras} brigam com pás na entrada de um túnel desmoronado. | Uma quer cavar, a outra teme novo desabamento. Há alguém vivo lá dentro.
+Uma {fera:fera} dorme sobre um monte de sacos de carga rasgados. | A carga é de um mercador que paga por ela. O animal acorda com o cheiro de comida.
+[[1d4+1]] {saqueadores:desertores} de uniforme rasgado levantam as mãos assim que veem o grupo. | Querem só passar. Sabem por onde o antigo comandante deles pretende atacar.
+Um casamento sobe o morro: noivos, músicos e uma mesa carregada. | Falta uma testemunha. Quem aceitar ganha banquete e dois parentes novos.
+
+# perigo
+Pedrinhas saltam pela encosta. Depois, pedras maiores. | Deslizamento. Correr para o lado, e não para baixo, é a saída. Dificuldade média.
+O topo do morro termina de repente num barranco escondido por mato. | Fácil de notar a pé. Quem vem correndo ou à noite pode cair.
+O vento no desfiladeiro empurra para a borda em rajadas. | Rajadas vêm em grupos de três. Avançar logo depois da terceira torna a travessia fácil.
+Uma ponte de cordas range entre dois morros. Faltam tábuas no meio. | Aguenta uma pessoa por vez. Carga pesada precisa ir separada, com corda.
+O chão soa oco sob os pés. | Mina antiga e mal escorada. Andar pelas pedras firmes é fácil; com carroça, difícil.
+Cercas de pedra formam um labirinto baixo de corredores sem saída. | Curral antigo. Pular as cercas é simples a pé. Montarias perdem uma hora.
+Uma névoa amarela dorme no fundo do vale. | Gás pesado que sai de uma fenda. Seguir pela encosta alta evita. No vale, dor de cabeça e tontura.
+A trilha encosta numa parede úmida de onde a água escorre cada vez mais grossa. | Uma lagoa no topo está para transbordar. Há dez minutos para sair do caminho da água.
+Cabras fogem morro acima sem motivo aparente. | Enxurrada chegando pelo leito seco. Segui-las é a decisão certa.
+O capim escorrega como sabão depois do orvalho. | Descer sentado ou em zigue-zague é seguro. Montarias precisam ser guiadas a pé.
+Estacas com trapos marcam um caminho que passa rente à beirada. | Alguém mudou as estacas para causar acidentes e saquear. O caminho certo está dez passos acima.
+Um zumbido grave vem de dentro da colina e faz os dentes doerem. | Vento em galerias. Quem fica mais de uma hora perto dorme mal. Tampar os ouvidos com cera basta.
+
+# achado
+Uma porta redonda na encosta, pintada de verde e trancada por fora. | Despensa de um povoado próximo. Os queijos valem mais do que parecem.
+Uma gruta com desenhos de mãos em três cores. | As mãos apontam o caminho para uma nascente. Uma delas é recente.
+Uma torre de vigia sem telhado, com um telescópio enferrujado. | Limpando a lente, dá para ver movimentos a um dia de distância.
+Degraus largos demais para uma pessoa levam ao topo da colina. | No alto há um trono de pedra. Quem se senta ouve sussurros no vento, sem perigo.
+Um forno de carvão ainda aceso e ninguém por perto. | Os carvoeiros se esconderam ao ouvir o grupo. Vendem carvão e contam o que viram.
+Uma balança de pedra que sempre pende para o mesmo lado. | No prato pesado há um compartimento com sementes raras.
+Um pomar em terraços, com frutas maduras e nenhuma cerca. | É de todos, desde que se plante uma muda. Colher sem plantar rende má fama.
+Um túnel seco atravessa a colina de lado a lado. | Economiza duas horas. No meio, alguém deixou uma lamparina cheia.
+Uma pedra com uma espada cravada até o cabo. | É só metade de uma espada, colada por brincalhões. A outra metade está numa taverna.
+Um cemitério pequeno, com uma cova aberta e vazia. | O nome na lápide é de alguém que ainda vive na região e não sabe disso.
+Uma mesa de pedra com um jogo de tabuleiro pela metade. | Dois rivais jogam um lance por mês. Mexer numa peça causa uma confusão divertida.
+Uma pedreira abandonada cheia de estátuas quase prontas. | Todas têm o mesmo rosto. O escultor procurava alguém e deixou o nome atrás de uma delas.
+
+# rastro
+Uma pedra do tamanho de um boi foi virada e a terra por baixo ainda está úmida. | Uma {fera:fera forte} procurava larvas aqui há menos de uma hora.
+Marcas de roda descem o morro sem marcas de cavalo. | Uma carroça se soltou. Está lá embaixo, quebrada e com metade da carga.
+Montinhos de três pedras, um a cada curva. | Caminho dos {povo:pastores}. Um monte de quatro pedras indica um esconderijo.
+Sangue seco nas pedras, sempre do lado esquerdo da trilha. | Alguém ferido sobe apoiado no paredão. Está numa gruta ali perto, fraco e consciente.
+Uivos que respondem uns aos outros de morros diferentes. | Um {bando:bando} se organiza para caçar ao anoitecer. Ainda não é o grupo que eles querem.
+Lascas de metal e um martelo com o cabo quente. | Alguém consertou armas aqui para [[1d4+2]] {saqueadores:saqueadores}. O ferreiro foi obrigado.
+Um risco fundo na rocha, reto e longo, como feito por um dedo. | Uma {ameaca:ameaça maior} afia as garras nesse paredão uma vez por semana.
+Tocos de vela sobre um crânio de cabra. | Alguém tentou acordar um {morto:morto}. Pela cera, foi na noite passada, e deu certo.
+Cabras pintadas com símbolos azuis pastam soltas. | Mensagem entre vilas. O azul quer dizer "não venham, doença".
+Música fraca sobe de uma fenda estreita. | Uma {magica:criatura mágica} canta para as pedras. Cantar de volta a deixa contente.
+Terra fresca sobre a trilha antiga e um tronco colocado para disfarçar. | Alguém fechou o caminho de propósito. Atrás do tronco há um acampamento vazio.
+Fios de seda grossa entre duas rochas, brilhando com o orvalho. | Uma {praga:praga} de aranhas ocupa a encosta sul. O norte está limpo.

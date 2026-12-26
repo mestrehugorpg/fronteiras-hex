@@ -1,0 +1,55 @@
+# encontro
+[[1d4+1]] {bando:predadores em bando} cercam um cavalo ferido. O dono grita por socorro de cima de uma árvore. | Os predadores querem o cavalo, não o dono. Largam a presa se perderem metade do grupo ou se receberem outra carne.
+Uma {fera:fera solitária} raspa as costas num tronco e ainda não percebeu ninguém. | Está bem alimentada. Só ataca se for encurralada ou se chegarem perto da toca, logo atrás dela.
+[[1d4+2]] {saqueadores:saqueadores} fingem consertar uma carroça tombada no meio da trilha. | As rodas estão intactas. Mais dois esperam na mata. Preferem cobrar pedágio a lutar.
+Duas famílias de {povo:gente da floresta} discutem aos gritos de quem é um cervo abatido. | A flecha é de uma, a armadilha é da outra. Quem mediar bem ganha guia por um dia.
+Um {morto:morto que anda} arrasta um machado e golpeia sempre a mesma árvore. | Foi lenhador. Se a árvore cair, ele para e se desfaz. Atacado, defende-se.
+Luzes dançam entre os galhos. Uma {magica:criatura mágica} imita a voz de alguém do grupo. | Está entediada e aceita trocar um segredo da mata por uma boa história.
+O chão se mexe: uma {praga:praga} desce das copas e cobre tudo que cheira a comida. | Fogo ou fumaça abre caminho. Largar as rações também resolve.
+Um caçador experiente apaga a fogueira às pressas e pede silêncio com o dedo. | Uma {ameaca:ameaça maior} passa a uns cem passos. Quem ficar quieto e contra o vento não é notado.
+[[1d3+1]] crianças de {povo:um povoado próximo} colhem cogumelos, longe demais de casa. | Seguiram uma trilha de fitas vermelhas. Alguém amarrou as fitas de propósito.
+Uma {fera:fera} jovem está presa numa armadilha de laço e geme baixo. | A mãe está a caminho. Quem soltar o filhote e recuar não é perseguido.
+[[1d4+1]] {saqueadores:homens armados} dormem em volta de uma fogueira quase apagada. O vigia também dorme. | Levam um prisioneiro amarrado, que jura ser inocente. É meia verdade: roubou, mas por fome.
+Um {povo:mateiro} carrega nas costas um altar de madeira do tamanho de uma porta. | Está mudando o santuário de lugar porque a árvore antiga adoeceu. Paga ajuda com ervas de cura.
+
+# perigo
+Os galhos estalam sem vento. Uma árvore enorme se inclina devagar sobre a trilha. | Está podre por dentro e cai em instantes. Dificuldade média para sair a tempo; quem falhar fica preso sob os galhos.
+A trilha some sob folhas fofas e o ar cheira a terra revirada. | Buraco coberto, fundo como dois homens. Fácil de notar com uma vara; difícil de sair sem corda.
+Um cheiro doce toma o ar e as pálpebras pesam. | Flores soltam pólen que dá sono. Pano molhado no rosto resolve. Quem dormir acorda se for levado para longe.
+A fumaça chega antes do estalo. Um fogo rasteiro avança com o vento. | O riacho fica a dez minutos, a favor do vento. Abrir uma faixa sem mato é difícil, mas salva a carga.
+Espinhos roxos fecham os dois lados do caminho e parecem mais próximos do que há pouco. | Crescem na direção do calor. Tochas atraem os galhos. Passar no escuro e em silêncio é fácil.
+Dezenas de vespeiros pendem dos galhos, na altura da cabeça. | Passar abaixado é fácil a pé e difícil com montaria. Barulho forte acorda todos de uma vez.
+As marcas nas árvores apontam para lados diferentes a cada vez que alguém olha. | O grupo anda em círculos. Marcar o chão, e não os troncos, desfaz a confusão.
+O riacho corre limpo, mas não há peixe, rã nem inseto por perto. | Água contaminada por um animal morto rio acima. Ferver resolve. Quem beber passa mal até o dia seguinte.
+Um laço de corda velha balança a um palmo do chão, quase invisível. | Há mais cinco armadilhas de caça em volta. Média para achar todas. O dono volta ao fim do dia.
+A chuva parou, mas pingos grossos e mornos continuam caindo das copas. | É seiva irritante, que queima os olhos. Capuz ou lona protegem. Lavar com água limpa alivia.
+O solo cede em ondas, como um colchão sobre raízes. | Embaixo há um vão cheio de água. Andar deitado ou espalhar o peso é fácil; correr rompe o chão.
+Todos os pássaros se calam ao mesmo tempo. Uma rajada quente desce do alto. | Vem uma tempestade curta e violenta. Há poucos minutos para achar abrigo longe das árvores altas.
+
+# achado
+Um poço de pedra com corda nova, sem nenhuma vila por perto. | A água é boa. No fundo há um balde com iniciais gravadas, de alguém que sumiu há um mês.
+Uma casa construída em volta de um carvalho vivo, com a porta aberta. | Vazia há uma semana. Há comida seca para três dias e um bilhete pedindo que reguem a árvore.
+Uma clareira perfeitamente redonda, onde a neve ou as folhas nunca pousam. | Lugar seguro para dormir. Quem acampa ali sonha com o dia anterior, em detalhes.
+Um cervo de pedra coberto de musgo, com moedas antigas aos pés. | Oferendas de caçadores. Deixar algo dá boa caça no dia seguinte; tirar algo ofende o povo local.
+Uma escada de cordas sobe até uma plataforma escondida nas copas. | Posto de vigia abandonado. De cima dá para ver dois hexes ao redor com clareza.
+Colmeias enormes num tronco oco, pesadas de mel escuro. | O mel conserva feridas limpas. Colher sem fumaça é difícil.
+Um círculo de tocos entalhados, cada um com o rosto de uma pessoa diferente. | Memorial de um povoado que partiu. Um dos rostos lembra muito alguém que o grupo conhece.
+Uma carroça tomada por trepadeiras, com a carga ainda coberta. | Tecidos estragados, mas também ferramentas boas e um mapa de atalhos com vinte anos.
+Uma fonte brota entre raízes e enche uma bacia feita por mãos cuidadosas. | Água fresca e limpa. Animais não brigam perto dela, e predadores também bebem ali.
+Um arco sem corda pendurado num galho, polido e sem poeira. | Alguém cuida dele todo dia. A dona aceita emprestar a quem explicar bem o motivo.
+Cogumelos azuis desenham um caminho que brilha de leve no escuro. | Levam a uma caverna seca, boa para esconder carga. Comidos, deixam a língua azul por dias.
+Um muro baixo cruza a mata em linha reta, sem começo nem fim à vista. | Fronteira de um reino esquecido. Segui-lo economiza meio dia para quem vai no mesmo rumo.
+
+# rastro
+Pegadas de botas que, no meio do caminho, viram patas. | Alguém trocou de forma ou calçou um disfarce. As patas afundam demais para um animal comum.
+Marcas de garras na altura dos ombros, em troncos dos dois lados da trilha. | Limite de território de uma {fera:fera solitária}. As marcas têm menos de um dia.
+Penas espalhadas em círculo e nenhum osso. | Um {bando:bando de caçadores} comeu aqui e levou os restos para filhotes. A toca fica a uma hora.
+Um botão de prata, um fio de lã vermelha e grama amassada. | Houve luta rápida ontem. Uma pessoa foi arrastada para o norte e outra fugiu para o sul.
+Cascas de árvore arrancadas em tiras compridas, todas do mesmo lado. | {povo:Moradores da mata} fazem corda com elas. O acampamento deles está perto e é amigável.
+Cinzas mornas escondidas sob folhas bem arrumadas. | [[1d4+2]] {saqueadores:saqueadores} dormiram aqui e não querem ser seguidos. Partiram ao amanhecer.
+Um rastro largo e liso, como se alguém tivesse puxado um barril molhado. | É de uma criatura rastejante. Termina num buraco sob raízes, recém-usado.
+Fitas coloridas amarradas em arbustos, uma a cada vinte passos. | Caminho seguro marcado por coletores de ervas. As fitas pretas avisam perigo.
+Silêncio, frio e folhas murchas num corredor estreito de mata viva. | Um {morto:morto-vivo} passou por ali à noite. O corredor aponta para o túmulo dele.
+Fezes com fragmentos de metal e um dente que não é de animal. | Uma {ameaca:ameaça maior} caça na região. Ela usa a mesma trilha a cada três dias.
+Pegadas pequenas e descalças dançam em volta de um toco. | Uma {magica:criatura mágica} brinca aqui em noites claras. Deixar um presente chama a atenção dela.
+Migalhas de pão a intervalos regulares. Formigas já levaram a metade. | Uma criança tentou marcar o caminho. Está a menos de uma hora, cansada e bem.

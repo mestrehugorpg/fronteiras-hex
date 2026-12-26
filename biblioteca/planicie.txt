@@ -1,0 +1,55 @@
+# encontro
+O capim alto se abre em [[1d4+1]] linhas que avançam na direção do grupo. | {bando:Predadores em bando} testam a presa mais lenta. Um grupo unido e barulhento os faz desistir.
+Uma {fera:fera enorme} pasta sozinha ao lado de um poste de cerca quebrado. | Fugiu de um criador, que paga para tê-la de volta sem ferimentos.
+[[1d4+3]] {saqueadores:cavaleiros sem brasão} surgem no horizonte e param para observar. | Medem o risco. Se o grupo parecer forte, oferecem escolta paga. Se parecer fraco, voltam à noite.
+Uma caravana de {povo:pastores} pede passagem. São mais de duzentas ovelhas. | Demora uma hora. Quem ajudar janta com eles e ouve um rumor verdadeiro.
+Um {morto:cavaleiro morto} cavalga em círculos em volta de um campo vazio. | Protege uma batalha que já acabou. Dizer que a guerra terminou, com alguma prova, o liberta.
+Uma {magica:criatura mágica} do tamanho de um punho corre à frente do vento e ri. | Aposta corrida com qualquer um. Se perder, desvia a chuva por um dia. Se ganhar, leva um chapéu.
+Uma nuvem escura e baixa vem contra o vento, zumbindo. | É uma {praga:praga} faminta. Há tempo para cobrir comida e montarias. Fumaça desvia a nuvem.
+O gado corre em disparada. Atrás dele, a terra treme no ritmo de passos. | Uma {ameaca:ameaça maior} caça o rebanho. Ficar no caminho do gado é tão perigoso quanto ela.
+Dois {povo:mensageiros} rivais correm lado a lado, trocando empurrões. | Levam versões diferentes da mesma carta. Quem ler as duas descobre uma mentira útil.
+Uma {fera:fera} cuida de um ninho bem no meio da estrada. | Dar a volta custa uma hora. Atravessar exige distração ou paciência.
+[[1d4+1]] {saqueadores:ladrões de cavalo} tentam acalmar animais que não obedecem. | Os cavalos são de um povoado a meio dia. Devolvê-los garante abrigo e comida.
+Um homem de chapéu largo vende chuva em garrafas ao lado de uma mesa posta. | É um charlatão simpático, mas uma das garrafas funciona de verdade e ele não sabe qual.
+
+# perigo
+O céu fica verde e o vento para de repente. | Um funil de vento se forma em minutos. Valas e margens fundas protegem. Tendas e carroças, não.
+O capim seco estala e uma linha de fogo cresce no horizonte. | Queimar uma faixa antes que o fogo chegue é a saída clássica. Dificuldade média.
+Buracos redondos por toda parte, do tamanho de um casco. | Tocas de roedores. A pé é fácil. A galope, uma montaria quebra a perna.
+O calor treme no ar e não há uma sombra até onde a vista alcança. | Viajar ao meio-dia esgota o grupo. Parar por quatro horas ou gastar o dobro de água evita isso.
+Raios caem ao longe. Cada um mais perto que o anterior. | O grupo é o ponto mais alto da planície. Deitar longe de metal e de animais é a melhor defesa.
+A estrada termina numa rachadura longa, com a largura de uma carroça. | Seca antiga. As bordas esfarelam. Há uma passagem firme a uma hora para o leste.
+Uma cerca de estacas afiadas, meio enterrada, aponta para quem chega. | Defesa de guerra esquecida. Fácil de ver de dia, difícil à noite. Bom material para abrigo.
+Sementes com ganchos cobrem roupas, pelos e cobertores. | Entram na pele e inflamam. Uma hora de limpeza resolve. Ignorar atrasa as montarias no dia seguinte.
+A água das poças reflete o céu errado: nuvens que não estão lá. | Miragem que atrai para um brejo salgado. Jogar uma pedra revela o fundo.
+O chão está coberto de granizo do tamanho de ovos, e o céu volta a escurecer. | Segunda onda em dez minutos. Carroças, escudos e lonas grossas bastam para se proteger.
+Um enxame de moscas segue o grupo e não larga os animais. | Provocam pânico nas montarias. Lama ou óleo no pelo afasta as moscas.
+A neblina sobe do chão e engole o mundo a três passos de distância. | Dura até o meio da manhã. Avançar às cegas pode desviar o grupo para o hex vizinho.
+
+# achado
+Um moinho sem pás, ainda com sacos de grão fechados. | O grão está bom. Um caderno mostra dívidas de meia dúzia de fazendeiros da região.
+Um círculo de pedras baixas alinhado com o nascer do sol. | Calendário antigo. Quem o entende prevê o clima dos próximos dois dias.
+Uma árvore solitária cheia de sapatos pendurados pelos cadarços. | Cada par é de alguém que chegou vivo à cidade. Dá sorte deixar um. Há botas boas ali.
+Um campo de flores vermelhas com o formato exato de um acampamento militar. | As flores crescem onde caíram soldados. Enterradas, há armas que ainda servem.
+Uma cabine de pedra na beira da estrada, com lenha seca e uma placa: "deixe o que puder". | Abrigo de viajantes. Quem deixa algo encontra ajuda melhor na próxima.
+Um balão de tecido remendado, preso ao chão por seis cordas. | A inventora está na vila comprando óleo. Um voo curto mostra todos os hexes em volta.
+O esqueleto de um animal gigante forma um túnel de costelas. | Bom abrigo contra o vento. Os ossos valem dinheiro para artesãos.
+Um marco de estrada com nomes de cidades que ninguém conhece. | As distâncias estão certas. Uma das cidades é hoje uma ruína a dois hexes.
+Um piano desafinado no meio do nada, com pegadas em volta. | Caiu de uma mudança. Tocar atrai curiosos de longe, bons e ruins.
+Um celeiro novo, pintado, sem casa nem estrada por perto. | Depósito de contrabandistas. Voltam em [[1d2+1]] dias. Há mercadoria, e também um livro de clientes.
+Um espantalho com roupa cara e bolsos costurados. | Nos bolsos há a chave de uma casa na cidade e um endereço.
+Uma lagoa rasa e cor-de-rosa, com aves dormindo de pé. | O sal da margem conserva carne por semanas. As aves avisam quando alguém se aproxima.
+
+# rastro
+Uma faixa de capim deitado, larga como uma estrada, cruza o caminho. | Um exército ou um rebanho passou ontem. As marcas de roda dizem que era um exército pequeno.
+Pegadas que andam sempre de costas. | Alguém quis esconder a direção. O calcanhar fundo entrega o truque.
+Ossos limpos, organizados por tamanho. | Um {bando:bando de predadores} não faz isso. {povo:Gente da planície} faz, para marcar terra de caça.
+Uma ferradura quente ao toque. | Um cavaleiro passou há minutos, com pressa. O cavalo vai mancar logo adiante.
+Uma linha de moedas de cobre caídas, cada vez mais espaçadas. | Saco furado de um cobrador de impostos. Ele ainda não percebeu e vai culpar alguém.
+Capim comido até a raiz numa área do tamanho de uma vila. | Uma {praga:praga} passou há dois dias e segue para o sul.
+Fumaça de cozinha no horizonte, fina e reta. | Fazenda isolada de {povo:moradores} cautelosos. Bater à porta de mãos vazias assusta menos.
+Uma sombra grande corre pelo chão, mas o céu está limpo. | Uma {ameaca:ameaça maior} voa muito alto. Está de passagem e volta ao entardecer.
+Cordas cortadas e marcas de casco em todas as direções. | [[1d4+2]] {saqueadores:ladrões} soltaram os cavalos de uma caravana para confundir a perseguição.
+Um buraco recém-tapado, com uma pá esquecida ao lado. | Dentro há um baú vazio. Quem o esvaziou deixou cair um anel.
+Pelos grossos presos no arame, a dois metros de altura. | Uma {fera:fera} ultrapassou a cerca sem saltar. Está mais alta do que o normal.
+Uma trilha de cera de vela em linha reta, cruzando campo aberto. | Procissão noturna até um túmulo. À noite, um {morto:morto} atende ao chamado.

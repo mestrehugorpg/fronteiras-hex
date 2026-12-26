@@ -1,0 +1,29 @@
+name: Publicar versão
+on:
+  push:
+    tags: ["v*"]
+permissions:
+  contents: write
+jobs:
+  publicar:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: Conferir a versão
+        run: |
+          v=$(jq -r .version module.json)
+          test "v$v" = "$GITHUB_REF_NAME"
+          test "$(jq -r .download module.json)" = "https://github.com/$GITHUB_REPOSITORY/releases/download/v$v/fronteiras-hex.zip"
+      - name: Testes
+        run: |
+          for f in scripts/*.mjs; do node --check "$f"; done
+          node testes/unidade.mjs
+      - name: Montar o pacote
+        run: zip -r fronteiras-hex.zip module.json README.md CHANGELOG.md LICENSE docs scripts styles packs
+      - name: Criar a versão
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh release create "$GITHUB_REF_NAME" fronteiras-hex.zip module.json --verify-tag --title "Fronteiras por Hex $GITHUB_REF_NAME" --notes "Veja o CHANGELOG.md para as mudanças desta versão."

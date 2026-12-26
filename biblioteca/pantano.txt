@@ -1,0 +1,55 @@
+# encontro
+[[1d4+1]] pares de olhos brilham na água, na mesma altura, e somem juntos. | {bando:Predadores em bando} preferem quem está na água. Em terra firme, só observam.
+Uma {fera:fera solitária} está atolada até o pescoço e desistiu de lutar. | Pode ser salva com cordas e paciência. Lembrará do rosto de quem ajudou.
+[[1d4+2]] {saqueadores:saqueadores} em barcos rasos oferecem travessia por um preço ótimo. | O barco para no meio do pântano, onde o preço muda. O barqueiro mais novo não concorda com isso.
+Uma {povo:moradora do brejo} caminha sobre a água com um cesto na cabeça. | Pisa em estacas submersas. Ensina o caminho a quem carregar o cesto sem perguntar o que há nele.
+Um {morto:morto-vivo} coberto de lodo pesca com uma linha sem anzol. | Só ataca quem fizer barulho. Entrega de bom grado o que já pescou, inclusive um baú pequeno.
+Uma luz azulada pisca e se afasta. É uma {magica:criatura mágica} à espera de companhia. | Leva até a beira de um atoleiro, por travessura. Recusar com educação a envergonha e ela ajuda.
+A água ferve de repente com uma {praga:praga} que procura sangue. | Sal ou fumaça afastam. Sair da água resolve em segundos, mas quem parou vira alvo.
+Um tronco enorme abre a boca. | É uma {ameaca:ameaça maior} emboscada. Move-se mal em terra seca, a trinta passos dali.
+Um curandeiro {povo:do pântano} atende uma fila de animais doentes. | A água do norte adoeceu os bichos. Ele paga quem descobrir a causa.
+Uma {fera:fera} defende ovos sobre uma jangada de galhos que deriva na direção do grupo. | Empurrar a jangada com uma vara comprida é fácil. Subir nela é um erro.
+[[1d3+1]] {saqueadores:fugitivos} acorrentados uns aos outros tentam atravessar o lodo. | Um deles é culpado de coisa grave. Os outros sabem e têm medo de contar.
+Um velho rema em círculos e pergunta que ano é. | Está perdido há dias por causa de vapores. Longe dali se recupera e lembra onde deixou suas economias.
+
+# perigo
+O chão firme treme como gelatina e a bota não sai mais. | Areia movediça. Deitar e pedir corda é fácil. Debater-se piora a cada tentativa.
+Bolhas estouram na superfície e uma chama azul corre sobre a água. | Gás do pântano. Apagar tochas por cem passos evita uma explosão.
+O caminho de tábuas está coberto por uma película verde. | Muito escorregadio. Cinza ou areia jogada na frente deixa seguro.
+Um cheiro de amêndoas e, logo depois, dor de cabeça. | Vapores que confundem. Quem ficar mais de dez minutos anda para o lado errado.
+A água sobe um palmo a cada minuto, sem chuva. | Alguém abriu uma represa rio acima. Há terra alta a dez minutos, seguindo as árvores mais velhas.
+Mosquitos em nuvem tão densa que não dá para falar. | Causam febre leve no dia seguinte. Lama na pele ou ervas queimadas bastam.
+Juncos afiados como navalha fecham a passagem. | Cortam couro fino. Abrir caminho com ferramenta longa leva meia hora e é fácil.
+A margem é só uma crosta sobre água funda e fria. | Rompe com peso de adulto. Seguir pegadas de animais grandes mostra onde é firme.
+Sanguessugas do tamanho de um dedo já subiram até os joelhos. | Arrancar causa ferida. Sal ou calor as solta. Quem ignorar amanhece fraco.
+Raízes se fecham devagar em volta do que ficar parado. | São lentas e fracas. Só ameaçam quem dorme. Acampar numa plataforma resolve.
+Um sapo vermelho em cada folha, todos virados para o grupo. | A pele deles é tóxica ao toque. Luvas e passos calmos bastam.
+A neblina cheira a metal e deixa um gosto amargo na boca. | Corrói ferro aos poucos. Óleo nas peças protege. Sair antes da noite é o mais seguro.
+
+# achado
+Uma casa sobre pernas de madeira, com lamparina acesa e ninguém dentro. | O dono pesca à noite. Aceita hóspedes que deixem as botas do lado de fora.
+Um barco afundado até a borda, com a carga amarrada e seca por cima. | Remédios e velas de um mercador. Há um nome para quem quiser devolver.
+Uma ilha perfeitamente quadrada. | É o topo de um prédio afundado. Um alçapão leva a uma sala ainda seca.
+Um sino pendurado numa árvore, com a corda ao alcance da mão. | Chama a balsa. Ela chega em uma hora, conduzida por uma família silenciosa e honesta.
+Flores brancas que só abrem quando alguém fala. | Boas para saber se há gente escondida: abrem também com cochichos.
+Um corpo antigo, preservado pela lama, com joias simples. | Oferenda ou crime, ninguém sabe. Um estudioso pagaria bem pela localização.
+Uma fileira de estacas com máscaras de barro. | Marca a entrada da aldeia. As máscaras com boca aberta indicam água boa.
+Uma árvore carregada de garrafas penduradas, tilintando. | Cada garrafa guarda um bilhete com um desejo. Algumas guardam bebida de verdade.
+Um tapete de musgo dourado cobre uma pedra morna. | Seco, o musgo estanca sangramento. Há o bastante para três usos.
+Um trecho de estrada de pedra emerge da lama e segue firme por uma hora. | Dobra a velocidade de viagem até acabar, de repente, num buraco.
+Um poço de óleo negro com baldes e uma tabela de preços. | Combustível ótimo para lamparinas. O dono confia que deixem o pagamento na caixa.
+Uma tartaruga velha com runas gravadas no casco. | As runas são um mapa. A tartaruga mora no lugar que o mapa mostra.
+
+# rastro
+Uma trilha de bolhas segue o grupo em linha reta, a vinte passos. | Uma {fera:fera} curiosa nada embaixo. Se o grupo parar, ela também para.
+Uma bota em pé na lama, ainda com meia. | O dono está a dez passos, afundado até a cintura e rouco de tanto gritar.
+Marcas de mãos enlameadas subindo numa árvore. | Alguém passou a noite lá em cima, com medo. As marcas embaixo são de um {bando:bando}.
+Juncos cortados em ângulo, formando um corredor. | Canal dos {saqueadores:contrabandistas}. É a rota mais rápida e a mais vigiada.
+Um rastro de folhas mortas flutua contra a correnteza. | Um {morto:morto-vivo} caminha pelo fundo. Procura algo que perdeu na água.
+Cantoria distante que muda de direção a cada verso. | {magica:Criaturas mágicas} disputam quem atrai mais viajantes. O refrão certo é o do leste.
+Água agitada e, de repente, nenhum som de rã. | Uma {ameaca:ameaça maior} se move por perto. Rãs voltam a cantar quando ela se afasta.
+Cascas de ovo do tamanho de uma bacia. | Nasceram ontem. Os filhotes já caçam e a mãe está em volta.
+Cestos de pesca vazios, todos cortados do mesmo lado. | Alguém rouba os {povo:pescadores}. As marcas são de faca, não de dente.
+Uma mancha de óleo colorido desce devagar pelo canal. | Vem de um barco virado há poucas horas, meio hex acima.
+Teias finas ligam todos os juncos de uma margem. | Uma {praga:praga} se instalou. Uma tocha limpa o caminho, mas avisa todo mundo.
+Varas fincadas na lama com nós em alturas diferentes. | Medem a cheia. Pelos nós, a água sobe hoje à noite.

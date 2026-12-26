@@ -1,0 +1,83 @@
+# clima
+Céu limpo e brisa leve. Dá para ver longe. | Viagem normal. Bom dia para mapear: avistar algo no hex vizinho fica fácil.
+Nuvens baixas e cinzentas, sem uma gota. | Viagem normal. Rastros duram mais e fogueiras são vistas de longe.
+Chuva fina que não para o dia inteiro. | Rastros somem em uma hora. Sem capa, o grupo dorme mal.
+Chuva forte. A trilha vira lama e ninguém escuta ninguém. | Carroças andam metade. Emboscadas ficam fáceis, dos dois lados.
+Neblina espessa até o meio da manhã. | Partir tarde ou arriscar perder o rumo. Ótimo para passar sem ser visto.
+Calor abafado e nenhum sopro de vento. | Dobre a água do dia ou descanse no pior horário.
+Vento constante, forte o bastante para arrancar chapéus. | Tiros e fogueiras ficam difíceis. Quem viaja a favor do vento ganha uma hora.
+Frio repentino, fora de época. | Sem agasalho, ninguém descansa direito. Animais procuram abrigo perto de gente.
+Tempestade com raios ao fim da tarde. | Há umas duas horas de aviso. Quem procurar abrigo cedo passa a noite em paz.
+Sol e chuva ao mesmo tempo, com arco-íris duplo. | O povo local diz que promessa feita sob ele deve ser cumprida.
+Granizo curto e barulhento, seguido de silêncio. | Plantações sofrem. Ajudar um fazendeiro hoje rende gratidão por muito tempo.
+O dia amanhece com uma luz estranha e avermelhada. | Fumaça ou poeira distante. Algo grande aconteceu a dois ou três hexes, na direção do vento.
+
+# viagem
+Um atalho que não estava no mapa aparece bem à frente. | Economiza duas horas. É seguro na ida, mas estreito demais para fugir.
+A trilha se divide em três e as placas foram arrancadas. | A do meio é a certa. As marcas de roda mais fundas confirmam.
+Uma roda, sela ou alça de mochila se quebra. | Meia hora de conserto com ferramentas. Sem elas, alguém carrega peso extra até a noite.
+O terreno ajuda e o grupo encontra um ótimo ritmo. | Avança um quarto a mais hoje, sem se cansar.
+Alguém percebe que passaram pelo mesmo tronco duas vezes. | Perderam uma hora. Um ponto alto ou o sol corrige o rumo.
+Um dos animais empaca e não há argumento que o convença. | Sentiu cheiro de predador adiante. Dar a volta custa uma hora e evita o problema.
+Uma ponte com guarda e uma fila de carroças. | Inspeção à procura de um fugitivo. Documentos ou boa conversa bastam.
+A comida de um dos sacos mofou. | Perdem-se dois dias de rações de uma pessoa. Dá para repor caçando ou comprando.
+Uma estrada nova, bem-feita e vazia. | Obra de um nobre ambicioso. Vai cobrar pedágio a partir da próxima semana.
+Um trecho queimado, ainda morno, corta a paisagem. | Fácil de atravessar, mas a cinza denuncia cada passo.
+O grupo encontra o próprio acampamento da noite anterior já ocupado. | Viajantes cansados o acharam vazio. Partilham o fogo sem problema.
+Do alto, vê-se o destino com clareza pela primeira vez. | O ânimo melhora. Também dá para notar um detalhe que o mapa não mostra.
+
+# acampamento
+Primeiro turno: galhos se quebram num ritmo regular, em volta do acampamento. | Um animal curioso atrás de comida. Vai embora se guardarem as sobras.
+Primeiro turno: uma luz distante responde quando alguém mexe na fogueira. | Outro acampamento, também desconfiado. Um sinal amigável é bem recebido.
+Primeiro turno: o fogo não pega de jeito nenhum. | Lenha úmida. Sem fogo, a noite é fria, mas ninguém de fora nota o grupo.
+Segundo turno: alguém fala dormindo e responde a perguntas. | Diz uma verdade constrangedora ou útil. Não lembra de nada ao acordar.
+Segundo turno: uma mochila está aberta e falta só uma coisa. | Um bicho ou um ladrãozinho levou algo pequeno e brilhante. O rastro é curto.
+Segundo turno: um viajante exausto pede para se sentar perto do fogo. | É quem diz ser. Em troca do abrigo, avisa sobre o perigo do dia seguinte.
+Segundo turno: silêncio total por dez minutos, sem um inseto sequer. | Algo grande passou longe. Apagar o fogo foi, ou teria sido, boa ideia.
+Terceiro turno: chuva entra na tenda pelo lado errado. | Mudar tudo de lugar custa sono. Quem escolheu bem o terreno não sofre nada.
+Terceiro turno: uma estrela cadente ilumina tudo por um segundo. | No clarão, dá para ver uma silhueta parada a cem passos. Ela também viu o grupo.
+Terceiro turno: a montaria acorda todos com um relincho. | Pressentiu um predador. Alguém alerta agora evita um ataque à carga.
+Noite inteira calma, com céu aberto e bom fogo. | Todos descansam bem. Ótimo momento para uma conversa entre personagens.
+Noite inteira de sonhos parecidos: todos sonham com a mesma porta. | A porta existe e está neste hex ou no próximo. Quem a encontrar vai reconhecê-la.
+
+# viajantes
+Uma mercadora com três mulas vende de tudo, menos o que está na terceira. | Leva remédio roubado para uma vila doente. Pede discrição, não ajuda.
+Um cobrador de impostos sem escolta caminha depressa e olha para trás. | Cobrou de quem não devia. Está sendo seguido e paga bem por companhia.
+Três músicos discutem o verso final de uma balada sobre uma derrota. | A balada conta, sem saber, onde está um esconderijo real.
+Uma peregrina descalça oferece água a todos que encontra. | Cumpre promessa por ter abandonado alguém. A pessoa abandonada ainda vive.
+Um casal de idosos empurra uma carroça cheia de relógios. | Um dos relógios anda para trás. É o único que não está à venda.
+Um jovem nobre disfarçado de camponês, com as mãos macias demais. | Foge de um casamento. A recompensa por ele é alta, e ele oferece um pouco mais.
+Uma caçadora leva um único troféu e não conta o que é. | Matou algo que era protegido. Procura quem a ajude a consertar o erro.
+Um carteiro com uma carta para alguém do grupo. | A carta é verdadeira e tem três meses. A notícia ainda importa.
+Um médico pede para examinar todos, de graça e com insistência. | Procura sinais de uma doença que ele mesmo deixou escapar.
+Duas crianças conduzem um boi enorme até a feira. | O boi vale pouco. O sino no pescoço dele é de prata e elas não sabem.
+Um soldado velho refaz sozinho o caminho de uma marcha antiga. | Visita o túmulo dos companheiros. Conta uma tática que ainda funciona nestas terras.
+Um contador de histórias paga por boatos, e paga bem. | Vende tudo para dois lados de uma briga. Lembra-se de cada rosto.
+
+# rumores
+"Tem gente comprando mapas velhos por aí, e paga sem olhar o preço." | Verdadeiro. Procuram uma entrada que só aparece em mapas anteriores à última guerra.
+"O poço da vila secou no mesmo dia em que o estranho chegou." | Meia verdade. O poço secou por uma obra vizinha. O estranho sabe disso e tem medo de falar.
+"A ponte velha cai com quem mente." | Falso, mas todos na região respeitam. Bom lugar para fazer acordos.
+"Vi luzes na torre abandonada três noites seguidas." | Verdadeiro. São estudiosos observando o céu, assustados com os curiosos.
+"O barão morreu faz um mês. Quem aparece na janela é outro." | Meia verdade. O barão está doente, e a filha usa as roupas dele para evitar uma disputa.
+"Quem planta aquela semente azul colhe dinheiro." | Falso. Um vendedor espalhou a história. A flor é bonita, e só.
+"Os animais estão indo todos para o sul." | Verdadeiro. Algo os espanta ao norte. Chega aqui em uma semana ou duas.
+"Tem um tesouro debaixo da forca." | Meia verdade. Havia. Alguém já cavou e deixou uma dívida assinada no lugar.
+"A curandeira nunca envelhece." | Falso. São mãe e filha, muito parecidas, e elas se divertem com o boato.
+"Sumiram três carroças na mesma curva." | Verdadeiro. As placas da curva foram viradas para um desfiladeiro.
+"O ferreiro só trabalha à noite porque não tem sombra." | Meia verdade. Trabalha à noite porque a luz lhe fere os olhos. Quem o tratar bem ganha desconto.
+"Estão pagando em dobro por gente que saiba cavar." | Verdadeiro. A obra é secreta, e os dois primeiros grupos se demitiram com medo.
+
+# complicacao
+E, além disso, alguém está observando tudo de longe. | Trabalha para um rival do grupo e ainda não decidiu de que lado fica.
+E, além disso, começa a chover forte neste exato momento. | Fogo, cordas e rastros ficam piores para todos, inclusive para os adversários.
+E, além disso, uma das pessoas envolvidas conhece alguém do grupo. | Uma lembrança boa e uma dívida pequena, as duas verdadeiras.
+E, além disso, há uma criança no lugar errado. | Está calma e viu mais do que devia. Protegê-la muda as prioridades de todos.
+E, além disso, o tempo é curto: isso acaba em dez minutos. | Desabamento, maré, reforços ou nascer do sol. Escolha o que couber na cena.
+E, além disso, alguém está mentindo por medo, não por maldade. | Se for tranquilizado, conta tudo. Se for ameaçado, piora a mentira.
+E, além disso, um objeto importante cai e rola para longe. | Alguém precisa escolher entre o objeto e a posição em que está.
+E, além disso, um segundo grupo quer a mesma coisa. | Chegam em instantes. São tão competentes quanto os personagens, e aceitam conversar.
+E, além disso, o lugar é sagrado para alguém. | Violência ali tem consequências sociais. Um pedido de licença abre portas.
+E, além disso, um animal assustado causa confusão. | Pode ser distração útil ou desastre, dependendo de quem reagir primeiro.
+E, além disso, a saída por onde vieram não existe mais. | Há outra, mais longa ou mais estranha. Voltar já não é simples.
+E, além disso, tudo parece fácil demais. | Desta vez é fácil mesmo. Deixe a desconfiança trabalhar por você.

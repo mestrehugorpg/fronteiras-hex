@@ -1,0 +1,55 @@
+# encontro
+[[1d4+1]] {bando:caçadores aquáticos} empurram o barco ou a margem, testando a resistência. | Param se levarem um golpe forte ou se ganharem peixe.
+Uma {fera:fera solitária} bebe água no único ponto raso. | Leva meia hora. Fazer barulho de longe a espanta; surpreendê-la é pior.
+[[1d4+2]] {saqueadores:piratas de água doce} estendem uma corrente de margem a margem. | Contam com o susto. A corrente está presa numa estaca podre, fácil de derrubar.
+Um grupo de {povo:ribeirinhos} puxa uma rede que não sai do lugar. | A rede prendeu a carga de um naufrágio. Metade fica com quem ajudar.
+Um {morto:barqueiro morto} espera com a mão estendida por uma moeda. | Faz a travessia em segurança a quem pagar. Não aceita pagamento falso e percebe na hora.
+Uma {magica:criatura mágica} penteia os cabelos de água e pergunta o nome de cada um. | Quem mentir o nome fica encharcado o dia todo. Quem disser a verdade atravessa a seco.
+Milhares de pequenas bocas: uma {praga:praga} sobe o rio em cardume. | Dura dez minutos. Um pedaço de carne atirado longe desvia todas.
+O lago baixa um palmo de uma só vez. Algo muito grande acabou de respirar. | Uma {ameaca:ameaça maior} dorme no fundo. Remos suaves não a acordam. Âncora, sim.
+Uma balsa com um casamento, um cabrito e nenhum balseiro desce a correnteza. | O balseiro caiu na água há uma curva. Está bem e bravo.
+Uma {fera:fera} construiu uma barragem que alagou a trilha. | Derrubar a barragem inunda a vila rio abaixo. Abrir só um lado resolve para todos.
+[[1d4+1]] {saqueadores:homens com lanternas} mergulham em turnos no mesmo ponto. | Procuram um cofre afundado. Desceram no lugar errado, e o mapa deles está de cabeça para baixo.
+Uma {povo:lavadeira} canta e a roupa se dobra sozinha. | Ela aprendeu a canção com o rio. Troca um verso por ajuda com os lençóis.
+
+# perigo
+A corrente parece calma, mas os galhos passam depressa demais. | Correnteza funda. Atravessar sem corda é difícil; duzentos passos acima há um trecho médio.
+Um rugido constante cresce depois da curva. | Cachoeira. Quem está na água tem pouco tempo para chegar à margem.
+Água barrenta, galhos inteiros e um cheiro de terra: o rio está subindo. | Cheia em meia hora. Acampamentos na margem somem. O terreno alto fica do lado oposto.
+A superfície gira devagar, com folhas presas no centro. | Redemoinho. Nadar junto com o giro e sair pela borda é médio. Nadar contra é inútil.
+Pedras redondas cobertas de limo fazem um caminho convidativo até a outra margem. | Escorregadias. Descalço ou com pano na sola é fácil. Com pressa, não.
+Estacas afiadas espreitam logo abaixo da superfície. | Defesa antiga contra barcos. A pé dá para desviar. De barco, o casco fura.
+A ponte balança mais do que deveria e um dos pilares sumiu. | Aguenta uma carroça leve. Passar um por vez é prudente; todos juntos, um desastre.
+O vento levanta ondas curtas e o barco começa a encher. | Tirar água sem parar mantém o barco. Virar a proa para as ondas ajuda. Dificuldade média.
+Um tronco enorme desce o rio na direção de quem atravessa. | Mergulhar ou empurrar com uma vara funciona. Ficar parado, não.
+A água está gelada a ponto de tirar o fôlego. | Mais de dois minutos rouba as forças. Uma fogueira pronta na margem faz toda a diferença.
+Redes velhas e cordas ondulam no fundo como algas. | Prendem pernas e remos. Uma faca à mão torna fácil. Sem ela, difícil.
+A margem desaba em blocos a cada onda. | Andar a cinco passos da beira evita. Quem cair fica entre a água e o barranco.
+
+# achado
+Um barquinho amarrado, com remos e um bilhete: "traga de volta". | Está em bom estado. Quem devolve encontra peixe fresco da próxima vez.
+Uma ilha com uma única macieira e um banco. | As maçãs são ótimas. No banco, duas iniciais e uma data que ainda vai chegar.
+Um naufrágio encalhado na areia, com a cabine fechada. | Vidros coloridos, instrumentos de navegação e um diário com a última rota.
+Uma escada de peixes esculpida na pedra ao lado da queda-d'água. | Dá para subir por ela. Leva a uma gruta seca atrás da cachoeira.
+Um marco com riscos e datas mostra até onde a água já subiu. | Pela marca mais alta, o acampamento de hoje precisa ficar bem mais acima.
+Uma roda-d'água gira e move um mecanismo que ninguém usa mais. | Era uma serraria. A lâmina ainda corta e há madeira boa empilhada.
+Uma praia de seixos brancos, todos com um furo no meio. | Ribeirinhos usam os seixos como dinheiro e amuleto. Um punhado compra uma refeição.
+Um farol pequeno para um lago tão tranquilo. | Aceso, chama os barcos de uma vila que não aparece no mapa.
+Garrafas presas a uma corda, resfriando na água. | São de um pescador que cochila ali perto. Ele divide, se alguém pedir.
+Um canal reto demais para ser natural sai do rio e entra na mata. | Leva a um ancoradouro antigo com argolas de bronze e um depósito vazio.
+Uma concha enorme aberta, macia por dentro como uma cama. | Quem dorme nela acorda descansado e com cheiro de sal por uma semana.
+Uma estátua submersa até a cintura, com o dedo sobre os lábios. | Falar alto ali espanta os peixes. Em silêncio, pesca-se o dobro.
+
+# rastro
+Escamas grandes como pires secam sobre uma pedra. | Uma {fera:fera} trocou de pele. As escamas servem para reforçar escudos.
+Um remo quebrado e uma lanterna ainda acesa boiando. | O barco virou há minutos. Há alguém agarrado aos juncos na outra margem.
+A areia mostra uma marca de quilha e muitas botas. | [[1d4+3]] {saqueadores:piratas} desembarcaram e voltam antes do anoitecer.
+Peixes mortos em fila, todos na mesma margem. | Alguém pesca com veneno. A água fica boa de novo a meia hora rio acima.
+Pegadas molhadas saem da água e não voltam. | Um {morto:afogado} caminhou para a vila mais próxima. A trilha ainda pinga.
+Conchas arrumadas em espiral na lama. | Uma {magica:criatura mágica} pede companhia. Completar a espiral a faz aparecer.
+Uma corda grossa mergulha no lago e está esticada. | Prende um viveiro dos {povo:ribeirinhos}. Puxar mostra peixes vivos e chama o dono.
+Um risco de lama sobe a margem e termina em penas. | Um {bando:bando} emboscou aves aqui. Costuma agir ao amanhecer.
+Barris vazios descem a corrente, um por minuto. | Alguém esvazia carga proibida rio acima. Está com pressa, porque a fiscalização chegou.
+O fundo do lago brilha em linhas que se movem devagar. | Uma {ameaca:ameaça maior} soltou ovos luminosos. Está perto e protege a área.
+Iscas novas penduradas nos galhos baixos, na altura dos olhos. | Marcam onde é raso. As vermelhas marcam onde alguém já se afogou.
+Troncos roídos em bisel, dezenas deles, todos esta semana. | Uma {praga:praga} de roedores vai represar o rio. A trilha alaga em dois dias.
