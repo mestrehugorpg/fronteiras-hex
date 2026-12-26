@@ -22,7 +22,7 @@ jobs:
           for f in scripts/*.mjs; do node --check "$f"; done
           node testes/unidade.mjs
       - name: Montar o pacote
-        run: zip -r fronteiras-hex.zip module.json README.md CHANGELOG.md LICENSE docs scripts styles packs
+        run: zip -r fronteiras-hex.zip module.json README.md CHANGELOG.md LICENSE docs scripts styles packs -x "*.gif"
       - name: Criar a versão
         env:
           GH_TOKEN: ${{ github.token }}
