@@ -8,12 +8,6 @@ Módulo para Foundry VTT que transforma qualquer cena com grade hexagonal em um 
 
 *English: paint regions on any hex-grid scene, with info cards, 30 hexcrawl tables and a creature cast taken from your own game system. Interface and tables are in Brazilian Portuguese only.*
 
-## Veja funcionando
-
-![Demonstração: escolher o terreno da região, montar o elenco, sortear encontros, mostrar a cena aos jogadores e trocar a fase da campanha](docs/imagens/demonstracao.gif)
-
-*Mapa e nomes criados só para esta demonstração; não vêm com o módulo.*
-
 ## O que ele faz
 
 - **Regiões pintadas à mão:** escolha uma cor e pinte os hexes. As fronteiras se desenham sozinhas.
@@ -22,6 +16,12 @@ Módulo para Foundry VTT que transforma qualquer cena com grade hexagonal em um 
 - **Elenco:** as tabelas falam em papéis, como "predador em bando", e você arrasta as criaturas do seu sistema para cada um, por terreno e fase da campanha.
 - **Segredo do mestre:** a nota e o monstro sorteado aparecem só para o mestre. A mesa recebe apenas a cena.
 - **Suas tabelas também servem:** arraste as que já existem no mundo ou cole uma lista.
+
+## Veja funcionando
+
+![Demonstração: escolher o terreno da região, montar o elenco, sortear encontros, mostrar a cena aos jogadores e trocar a fase da campanha](docs/imagens/demonstracao.gif)
+
+*Mapa e nomes criados só para esta demonstração; não vêm com o módulo.*
 
 | Card fixo | Resultado do sorteio |
 | --- | --- |
